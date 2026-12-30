@@ -1,0 +1,1 @@
+const resize=new ResizeObserver(entries=>entries.forEach(({target,contentRect})=>target.style.setProperty('--preview-scale',contentRect.width/1280)));document.querySelectorAll('.live-preview').forEach(el=>resize.observe(el));
